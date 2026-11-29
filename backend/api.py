@@ -14,7 +14,7 @@ app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 # While testing locally, "*" is fine. Before deploying, replace it with your
 # frontend's real address, e.g. ["https://your-project.vercel.app"]
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, https://chimerical-biscotti-b963ec.netlify.app/ allow_methods=["*"], allow_headers=["*"])
 
 class IndexRequest(BaseModel):
     url: str
