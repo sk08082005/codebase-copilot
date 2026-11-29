@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+slowapi
+chromadb
+gitpython
+python-dotenv
+google-genai
+pydantic
