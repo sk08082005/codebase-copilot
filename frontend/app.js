@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://codebase-copilot-gvje.onrender.com";
 
 const els = {
   themeToggle: document.getElementById("theme-toggle"),
